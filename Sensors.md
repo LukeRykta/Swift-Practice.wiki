@@ -36,7 +36,6 @@
 https://developer.apple.com/documentation/corehaptics/preparing_your_app_to_play_haptics
 ## Setting up taptic engine:
 >  The [CHHapticEngine](https://developer.apple.com/documentation/corehaptics/chhapticengine) is your app’s interface to the haptic device. Use an instance of a haptic engine to perform these key tasks:
-
 > * Create players to play those haptic and audio patterns.
 > * Play haptic patterns directly from a file URL.
 > * Modulate haptic patterns during playback.
