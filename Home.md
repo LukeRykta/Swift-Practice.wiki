@@ -12,6 +12,6 @@
     Contacts, DB, etc...
 ### **[Tools](https://github.com/LukeRykta/Swift-Practice/wiki/Tools)** 
     XCode
-### **[Resources](https://github.com/LukeRykta/Swift-Practice/wiki/Tools)** 
+### **[Resources](https://github.com/LukeRykta/Swift-Practice/wiki/Resources)** 
     Art, Assets, etc...
 
