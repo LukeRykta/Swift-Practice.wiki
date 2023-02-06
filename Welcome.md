@@ -7,3 +7,5 @@ There are 3 core areas for research (tentative):
 * **Sensors** (Accelerometer, Gyroscope, Bluetooth, Taptic Engine)
 * **Programming** (Swift, JavaScript)
 * **XCode Environment** (Companion configuration) 
+
+Each category has a dedicated page that can be found in the sidebar for content sharing.
