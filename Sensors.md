@@ -46,14 +46,23 @@ https://developer.apple.com/documentation/corehaptics/preparing_your_app_to_play
 > Create this engine early in your app’s life cycle—for example, in your main view controller’s [viewDidLoad()](https://developer.apple.com/documentation/uikit/uiviewcontroller/1621495-viewdidload)—and store it in an instance variable or property so it doesn’t go out of scope during playback.
 
 `
+
 var engine: CHHapticEngine!
+
 ...
+
 // Create and configure a haptic engine.
+
 do {
+
     engine = try CHHapticEngine()
+
 } catch let error {
+
     fatalError("Engine Creation Error: \(error)")
+
 }
+
 `
 
 # Speaker
