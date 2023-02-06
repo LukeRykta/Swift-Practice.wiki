@@ -4,8 +4,12 @@
 
 ## There are 4 core areas for research:
 
-* ### **[Sensors](https://github.com/LukeRykta/Swift-Practice/wiki/Sensors)** (Accelerometer, Gyroscope, Bluetooth, Taptic Engine)
-* ### **[Programming](https://github.com/LukeRykta/Swift-Practice/wiki/Programming)** (Swift, SwiftUI, JavaScript)
-* ### **[APIs](https://github.com/LukeRykta/Swift-Practice/wiki/APIs)** (Contacts, DB, etc..)
-* ### **[Tools](https://github.com/LukeRykta/Swift-Practice/wiki/Tools)** (XCode) 
+* ### **[Sensors](https://github.com/LukeRykta/Swift-Practice/wiki/Sensors)** 
+      (Accelerometer, Gyroscope, Bluetooth, Taptic Engine)
+* ### **[Programming](https://github.com/LukeRykta/Swift-Practice/wiki/Programming)**
+      (Swift, SwiftUI, JavaScript)
+* ### **[APIs](https://github.com/LukeRykta/Swift-Practice/wiki/APIs)** 
+      (Contacts, DB, etc..)
+* ### **[Tools](https://github.com/LukeRykta/Swift-Practice/wiki/Tools)** 
+      (XCode) 
 
