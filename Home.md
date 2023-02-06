@@ -9,7 +9,7 @@
 ### **[Programming](https://github.com/LukeRykta/Swift-Practice/wiki/Programming)**
     Swift, SwiftUI, JavaScript
 ### **[APIs](https://github.com/LukeRykta/Swift-Practice/wiki/APIs)** 
-    contacts, DB, etc...
+    Contacts, DB, etc...
 ### **[Tools](https://github.com/LukeRykta/Swift-Practice/wiki/Tools)** 
     XCode
 
