@@ -17,11 +17,11 @@ Request permission from the user to read, create, and modify their Contacts entr
 
 > * Add the required [NSContactsUsageDescription](https://developer.apple.com/documentation/bundleresources/information_property_list/nscontactsusagedescription) key to your app’s Info.plist file.
 
-> _NOTE: The value for this key is a string that describes what your app does with the user’s contacts. Be concise, but clear, so users feel confident granting authorization. Your app terminates if you request authorization without this key in the_ [Info.plist file](https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Introduction/Introduction.html).
+> The value for this key is a string that describes what your app does with the user’s contacts. Be concise, but clear, so users feel confident granting authorization. Your app terminates if you request authorization without this key in the_ [Info.plist file](https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Introduction/Introduction.html).
 
 
 3. **Request authorization from your app**
 
 > * Call the [requestAccess(for:completionHandler:)](https://developer.apple.com/documentation/contacts/cncontactstore/1402873-requestaccess) class method of [CNContactStore](https://developer.apple.com/documentation/contacts/cncontactstore) before accessing Contacts entries. Specify [CNEntityType.contacts](https://developer.apple.com/documentation/contacts/cnentitytype/contacts) in the call.
 
-> _NOTE: The system remembers your app’s authorization status so that subsequent calls to the_ [requestAccess(for:completionHandler:)](https://developer.apple.com/documentation/contacts/cncontactstore/1402873-requestaccess) _method don’t prompt the user again._
+> The system remembers your app’s authorization status so that subsequent calls to the_ [requestAccess(for:completionHandler:)](https://developer.apple.com/documentation/contacts/cncontactstore/1402873-requestaccess) _method don’t prompt the user again._
