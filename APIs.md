@@ -1,4 +1,6 @@
 # Contacts
+![image](https://user-images.githubusercontent.com/80142097/216882739-3b22a682-a089-43bc-8f26-dda7382e42d3.png)
+
 **Introduction**
 
 > The Contacts framework provides Swift and Objective-C APIs to access the user’s contact information. Because most apps read contact information without making any changes, this framework is optimized for thread-safe, read-only usage.
