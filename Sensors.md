@@ -36,6 +36,7 @@
 https://developer.apple.com/documentation/corehaptics/preparing_your_app_to_play_haptics
 ## Setting up taptic engine:
 >  The [CHHapticEngine](https://developer.apple.com/documentation/corehaptics/chhapticengine) is your app’s interface to the haptic device. Use an instance of a haptic engine to perform these key tasks:
+
 >• Create players to play those haptic and audio patterns.
 
 >• Play haptic patterns directly from a file URL.
@@ -44,6 +45,7 @@ https://developer.apple.com/documentation/corehaptics/preparing_your_app_to_play
 
 > Create this engine early in your app’s life cycle—for example, in your main view controller’s [viewDidLoad()](https://developer.apple.com/documentation/uikit/uiviewcontroller/1621495-viewdidload)—and store it in an instance variable or property so it doesn’t go out of scope during playback.
 
+`
 var engine: CHHapticEngine!
 ...
 // Create and configure a haptic engine.
@@ -52,6 +54,7 @@ do {
 } catch let error {
     fatalError("Engine Creation Error: \(error)")
 }
+`
 
 # Speaker
 ![image](https://user-images.githubusercontent.com/80142097/216863438-70f6adda-905a-4728-a052-ae0ee71e75f5.png)
