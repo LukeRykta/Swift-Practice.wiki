@@ -24,12 +24,6 @@ https://icons8.com/
 Step2.
 
 `
-//
-//  SplashView.swift
-//  RTK_Spike
-//
-//  Created by Jason Cheladyn on 2022/04/04.
-//
 import SwiftUI
 
 struct SplashView: View {
@@ -64,6 +58,7 @@ struct SplashView_Previews: PreviewProvider {
     static var previews: some View {
         SplashView()
     }
-}`
+}
+`
 
 
