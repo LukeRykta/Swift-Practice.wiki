@@ -1,4 +1,4 @@
-# Welcome to the Swift-Practice wiki!
+# **Welcome to the Swift-Practice wiki!**
 
 **All R&D documentation, knowledge sharing, and tutorials can be added here.**
 
