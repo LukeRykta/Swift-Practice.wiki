@@ -6,6 +6,6 @@
 
 * **[Sensors](https://github.com/LukeRykta/Swift-Practice/wiki/Sensors)** (Accelerometer, Gyroscope, Bluetooth, Taptic Engine)
 * **[Programming](https://github.com/LukeRykta/Swift-Practice/wiki/Programming)** (Swift, SwiftUI, JavaScript)
-* **Tools** (XCode) 
+* **[Tools](https://github.com/LukeRykta/Swift-Practice/wiki/Tools)** (XCode) 
 
 Each category has a dedicated page that can be found in the sidebar for content sharing.
