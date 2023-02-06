@@ -5,7 +5,7 @@
 ### There are 3 core areas for research (tentative):
 
 * **[Sensors](https://github.com/LukeRykta/Swift-Practice/wiki/Sensors)** (Accelerometer, Gyroscope, Bluetooth, Taptic Engine)
-* **Programming** (Swift, SwiftUI, JavaScript)
+* **[Programming](https://github.com/LukeRykta/Swift-Practice/wiki/Programming)** (Swift, SwiftUI, JavaScript)
 * **Tools** (XCode) 
 
 Each category has a dedicated page that can be found in the sidebar for content sharing.
