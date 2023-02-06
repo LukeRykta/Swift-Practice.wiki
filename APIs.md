@@ -6,12 +6,12 @@
 ### [Requesting authorization](https://developer.apple.com/documentation/contacts/requesting_authorization_to_access_contacts) to access contacts:
 Request permission from the user to read, create, and modify their Contacts entries.
 
-1. **Overview:**
+1. **Overview**
 
 > * To check whether your app has authorization, use [authorizationStatus(for:)](https://developer.apple.com/documentation/contacts/cncontactstore/1403143-authorizationstatus).
 > * When the authorization status is [CNAuthorizationStatus.notDetermined](https://developer.apple.com/documentation/contacts/cnauthorizationstatus/notdetermined), you can request authorization, which displays a prompt to the user.
 
-2. **Configure your information property list file:**
+2. **Configure your information property list file**
 
 > * Add the required [NSContactsUsageDescription](https://developer.apple.com/documentation/bundleresources/information_property_list/nscontactsusagedescription) key to your app’s Info.plist file.
 
