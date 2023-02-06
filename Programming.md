@@ -16,3 +16,54 @@
 
 ## Splash Screen
 
+Step1.
+Find a logo/icon image to add to your asset file.
+ICONS8 resource:
+https://icons8.com/
+
+Step2.
+
+`
+//
+//  SplashView.swift
+//  RTK_Spike
+//
+//  Created by Jason Cheladyn on 2022/04/04.
+//
+import SwiftUI
+
+struct SplashView: View {
+    
+    @State var isActive: Bool = false
+    
+    var body: some View {
+        ZStack {
+            if self.isActive {
+                MainView()
+            } else {
+                Rectangle()
+                    .background(Color.black)
+                Image("LiyickyLogoWhite")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 300, height: 300)
+            }
+        }
+        .onAppear {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) {
+                withAnimation {
+                    self.isActive = true
+                }
+            }
+        }
+    }
+        
+}
+
+struct SplashView_Previews: PreviewProvider {
+    static var previews: some View {
+        SplashView()
+    }
+}`
+
+
