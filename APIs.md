@@ -19,3 +19,7 @@ _NOTE: The value for this key is a string that describes what your app does with
 
 
 **Request authorization from your app**
+
+> 1. Call the [requestAccess(for:completionHandler:)](https://developer.apple.com/documentation/contacts/cncontactstore/1402873-requestaccess) class method of [CNContactStore](https://developer.apple.com/documentation/contacts/cncontactstore) before accessing Contacts entries. Specify [CNEntityType.contacts](https://developer.apple.com/documentation/contacts/cnentitytype/contacts) in the call.
+
+_NOTE: The system remembers your app’s authorization status so that subsequent calls to the_ [requestAccess(for:completionHandler:)](https://developer.apple.com/documentation/contacts/cncontactstore/1402873-requestaccess) _method don’t prompt the user again._
