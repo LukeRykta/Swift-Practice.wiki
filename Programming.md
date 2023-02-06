@@ -8,7 +8,8 @@
 ***
 
 # SwiftUI
-![image](https://user-images.githubusercontent.com/33665021/216874795-4504b0ed-e913-4b19-b080-3131504a8914.png)
+![image](https://user-images.githubusercontent.com/80142097/216887338-050aa80c-f252-43e7-823e-0bdc807ffab8.png)
+
 
 **Introduction**
 
