@@ -23,7 +23,6 @@ https://icons8.com/
 
 Step2.
 
-`
 
 import SwiftUI
 
@@ -61,7 +60,5 @@ struct SplashView_Previews: PreviewProvider {
     }
 }
 
-
-`
 
 
