@@ -15,7 +15,7 @@ Request permission from the user to read, create, and modify their Contacts entr
 
 > 1. Add the required [NSContactsUsageDescription](https://developer.apple.com/documentation/bundleresources/information_property_list/nscontactsusagedescription) key to your app’s Info.plist file.
 
-_NOTE: The value for this key is a string that describes what your app does with the user’s contacts. Be concise, but clear, so users feel confident granting authorization. Your app terminates if you request authorization without this key in the [Info.plist file](https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Introduction/Introduction.html)._
+_NOTE: The value for this key is a string that describes what your app does with the user’s contacts. Be concise, but clear, so users feel confident granting authorization. Your app terminates if you request authorization without this key in the_ [Info.plist file](https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Introduction/Introduction.html).
 
 
 **Request authorization from your app**
