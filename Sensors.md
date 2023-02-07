@@ -27,6 +27,7 @@ One crucial function that we will need to use is the `CMSensorRecorder` which is
 We will primarily use this function in order to record preliminary data needed to detect the user action. Getting some preliminary readings will prime us in understanding what variables we are interested in and what values we are looking for. 
 
 For the actual application we will need to use the `startDeviceMotionUpdates` function. 
+This function allows us to update and view a few key variables `userAcceleration` and `gravity`. 
 
 ***
 
