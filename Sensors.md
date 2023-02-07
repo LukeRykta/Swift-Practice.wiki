@@ -18,7 +18,7 @@ The main functionalities of this library we will be interested in is the ability
 
 
 
-One crucial function that we will need to use is the **CMSensorRecorder** which is an object that gathers and retrieves accelerometer data from a device. Here is a simple code example from the Core Motion documentation demonstrating the syntax needed to record accelerometer data: 
+One crucial function that we will need to use is the `CMSensorRecorder` which is an object that gathers and retrieves accelerometer data from a device. Here is a simple code example from the Core Motion documentation demonstrating the syntax needed to record accelerometer data: 
 
     if CMSensorRecorder.isAccelerometerRecordingAvailable(){
         let recorder = CMSensorRecorder()
@@ -26,6 +26,7 @@ One crucial function that we will need to use is the **CMSensorRecorder** which 
     }
 We will primarily use this function in order to record preliminary data needed to detect the user action. Getting some preliminary readings will prime us in understanding what variables we are interested in and what values we are looking for. 
 
+For the actual application we will need to use the `startDeviceMotionUpdates` function. 
 
 ***
 
