@@ -18,7 +18,6 @@ One crucial function that we will need to use is the **CMSensorRecorder** which 
         let recorder = CMSensorRecorder()
         recorder.recordAccelerometerForDuration(20 * 60)  // Record for 20 minutes
     }
-
 We will primarily use this function in order to record preliminary data needed to detect the user action. Getting some preliminary readings will prime us in understanding what variables we are interested in and what values we are looking for. 
 
 
