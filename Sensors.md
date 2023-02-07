@@ -28,7 +28,18 @@ We will primarily use this function in order to record preliminary data needed t
 
 For the actual application we will need to use the `startDeviceMotionUpdates` function. 
 This function allows us to update and view a few key variables `userAcceleration` and `gravity`.
-Both of these variables are 3-dimensional vectors with corresponding floating point values on x,y and z axes.
+These vectors are structs which have three variables: 
+
+`var x: Double`
+X-axis acceleration in G's (gravitational force).
+
+`var y: Double`
+Y-axis acceleration in G's (gravitational force).
+
+`var z: Double`
+Z-axis acceleration in G's (gravitational force).
+
+
 ***
 
 # Gyroscope
