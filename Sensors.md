@@ -13,7 +13,7 @@
 
 > One crucial function that we will use is the CMSensorRecorder which is an object that gathers and retrieves accelerometer data from a device. Here is a simple code example from the Core Motion library demostrating the syntax needed to record accelerometer data: 
 
-`if CMSensorRecorder.isAccelerometerRecordingAvailable() {
+`if CMSensorRecorder.isAccelerometerRecordingAvailable() {\n
 let recorder = CMSensorRecorder()
 recorder.recordAccelerometerForDuration(20 * 60)  // Record for 20 minutes
 }`
