@@ -18,7 +18,8 @@ Below is a figure showing the accelerometer's normal axes and where they point o
 
 
 
-One crucial function that we will need to use is the `CMSensorRecorder` which is an object that gathers and retrieves accelerometer data from a device. Here is a simple code example from the Core Motion documentation demonstrating the syntax needed to record accelerometer data: 
+One crucial function that we will need to use is the `CMSensorRecorder` which is an object that gathers and retrieves accelerometer data from a device. 
+Here is a simple code example from the Core Motion documentation demonstrating the syntax needed to record accelerometer data: 
 
     if CMSensorRecorder.isAccelerometerRecordingAvailable(){
         let recorder = CMSensorRecorder()
