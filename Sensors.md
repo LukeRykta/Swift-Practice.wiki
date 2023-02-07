@@ -6,6 +6,8 @@
 
 > An accelerometer is a device that measures the vibration, or acceleration of motion of a structure. The force caused by vibration or a change in motion (acceleration) causes the mass to "squeeze" the piezoelectric material which produces an electrical charge that is proportional to the force exerted upon it. Since the charge is proportional to the force, and the mass is a constant, then the charge is also proportional to the acceleration.
 
+**Using the Core Motion Framework with the Onboard accelerometer found on IOS and WatchOS Devices**
+
 ***
 
 # Gyroscope
