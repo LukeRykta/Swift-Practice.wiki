@@ -39,6 +39,22 @@ Y-axis acceleration in G's (gravitational force).
 `var z: Double`
 Z-axis acceleration in G's (gravitational force).
 
+>Why use these parameters?
+Let’s think about the action of fist-bumping someone. 
+
+1. The knuckles would be pointed forwards and the Watch-face would be pointed upwards
+ (a gravity vector should be a reliable tool to let us know when the watch is oriented in the correct direction).
+> * The gravity vector would be pointed towards the negative z-direction. 
+> * Of course, we shouldn’t assume perfection, some tolerances will have to be made so having a range of values might be better, ∓ some value.  
+
+2. The fist moves forward producing a vector in a direction parallel to the x-axis (assuming the normals on a Watch are the same as an iPhone).
+NOTE: The reason why I say parallel to the x-axis, rather than specifically the negative x-direction or something, is because the watch could be on either the left or right hand thus reversing those respective axes of the user vector. 
+
+3. A collision occurs increasing the user vector for a short duration and then sharply decreasing as the fist has now hit the other person’s fist (hopefully) and motion ceases. 
+
+4. Perform some action.
+
+
 
 ***
 
