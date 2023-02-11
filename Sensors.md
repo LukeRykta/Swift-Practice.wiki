@@ -6,7 +6,7 @@
 
 > An accelerometer is a device that measures the vibration, or acceleration of motion of a structure. The force caused by vibration or a change in motion (acceleration) causes the mass to "squeeze" the piezoelectric material which produces an electrical charge that is proportional to the force exerted upon it. Since the charge is proportional to the force, and the mass is a constant, then the charge is also proportional to the acceleration.
 
-**Using the Core Motion Framework with IOS and WatchOS Devices**
+### Using the Core Motion Framework with IOS and WatchOS Devices
 
 > Core Motion reports motion- and environment-related data from the onboard hardware of iOS devices, including from the accelerometers and gyroscopes, and from the pedometer, magnetometer, and barometer. You use this framework to access hardware-generated data so that you can use it in your app. For example, a game might use accelerometer and gyroscope data to control onscreen game behavior. 
 
@@ -26,11 +26,11 @@ Here is a simple code example from the Core Motion documentation demonstrating t
         let recorder = CMSensorRecorder()
         recorder.recordAccelerometerForDuration(20 * 60)  // Record for 20 minutes
     }
-We will primarily use this function in order to record preliminary data needed to detect the user action. Getting some preliminary readings will prime us in understanding what variables we are interested in and what values we are looking for. 
+We will primarily use this function in order to record preliminary data needed to detect user action. Getting some preliminary readings will prime us in understanding what variables we are interested in and what values we are looking for. 
 
-For the actual application we will need to use the `startDeviceMotionUpdates` function. 
+For the actual application, we will need to use the `startDeviceMotionUpdates` function. 
 This function allows us to update and view a few key variables `userAcceleration` and `gravity`.
-These vectors are structs which have three variables: 
+These vectors are structs that have three variables: 
 
 `var x: Double`
 X-axis acceleration in G's (gravitational force).
@@ -41,9 +41,9 @@ Y-axis acceleration in G's (gravitational force).
 `var z: Double`
 Z-axis acceleration in G's (gravitational force).
 
->Why use these parameters?
+### Why use these parameters?
 
-Let’s think about the action of fist-bumping someone. 
+> Let’s think about the action of fist-bumping someone. 
 
 1. The knuckles would be pointed forwards and the Watch-face would be pointed upwards
  (a gravity vector should be a reliable tool to let us know when the watch is oriented in the correct direction).
