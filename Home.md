@@ -10,7 +10,7 @@
     Swift, SwiftUI, JavaScript
 ### **[APIs](https://github.com/LukeRykta/Swift-Practice/wiki/APIs)** 
     Contacts, DB, etc...
-### **[Tools](https://github.com/LukeRykta/Swift-Practice/wiki/Tools)** 
+### **[Devices](https://github.com/LukeRykta/Swift-Practice/wiki/Devices)** 
     XCode
 ### **[Resources](https://github.com/LukeRykta/Swift-Practice/wiki/Resources)** 
     Art, Assets, etc...
