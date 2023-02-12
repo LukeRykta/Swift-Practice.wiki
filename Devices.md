@@ -2,13 +2,11 @@
 ![image](https://user-images.githubusercontent.com/33665021/218339177-507a9074-8d57-4c97-8e2a-73e813435793.png)
 
 Step 1. 
-
 > Install Xcode from https://developer.apple.com/xcode/
 
 Step 2. 
 
 > Open Xcode and create a new project
-
 > <img width="450" alt="MacStep2" src="https://user-images.githubusercontent.com/33665021/218340346-09c794e9-4390-4d25-a5b2-e6db4145c69c.png">
 
 Step 3.
