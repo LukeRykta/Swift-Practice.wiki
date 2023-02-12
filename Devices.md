@@ -1,7 +1,6 @@
 # Macbook
-![image](https://user-images.githubusercontent.com/33665021/218341057-742bcb7e-bbb4-4cba-b552-4ca23abc0267.png)
 
-[![image](https://user-images.githubusercontent.com/33665021/218341004-1ff4727f-76bc-466b-8f25-7bdbfb76c22f.png)](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdeveloper.apple.com%2Fdesign%2Fhuman-interface-guidelines%2Ffoundations%2Fapp-icons%2F&psig=AOvVaw3gU3KZiVsKFjQmHpeZeAbW&ust=1676327204691000&source=images&cd=vfe&ved=0CA8QjRxqFwoTCMibm86Dkf0CFQAAAAAdAAAAABAZ)
+![icons8-xcode-450](https://user-images.githubusercontent.com/33665021/218341145-8225bc13-c48a-4a63-b957-17a5e71319c6.png)
 
 Step 1. 
 > Install Xcode from https://developer.apple.com/xcode/
