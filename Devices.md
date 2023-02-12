@@ -13,13 +13,13 @@ Step 2.
 Step 3.
 
 > Name your project
-
+>
 > <img width="450" alt="MacStep3" src="https://user-images.githubusercontent.com/33665021/218340361-f0a42eb6-4781-4bb4-9ebc-4d81ccfe9ba5.png">
 
 Step 4.
 
 > Create a file to store your Xcode programs (i.e. XcodePrograms)
-
+>
 > <img width="450" alt="MacStep4" src="https://user-images.githubusercontent.com/33665021/218340373-c3e856f2-27f0-4aa8-bb7d-f3dc5f24960f.png">
 
 
