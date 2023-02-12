@@ -1,8 +1,16 @@
 # Mac
 ![image](https://user-images.githubusercontent.com/33665021/218339177-507a9074-8d57-4c97-8e2a-73e813435793.png)
 
-1. Install xcode from https://developer.apple.com/xcode/
-2. 
+1. Install Xcode from https://developer.apple.com/xcode/
+<img width="450" alt="MacStep2" src="https://user-images.githubusercontent.com/33665021/218340346-09c794e9-4390-4d25-a5b2-e6db4145c69c.png">
+
+2. Open Xcode and create a new project
+<img width="450" alt="MacStep3" src="https://user-images.githubusercontent.com/33665021/218340361-f0a42eb6-4781-4bb4-9ebc-4d81ccfe9ba5.png">
+
+3. Name your project
+<img width="450" alt="MacStep4" src="https://user-images.githubusercontent.com/33665021/218340373-c3e856f2-27f0-4aa8-bb7d-f3dc5f24960f.png">
+
+
 
 # iPhone
 
