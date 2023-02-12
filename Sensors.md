@@ -79,6 +79,15 @@ Z-axis acceleration in G's (gravitational force).
 
 > Bluetooth is an open wireless technology standard for transmitting fixed and mobile electronic device data over short distances. 
 
+### Using the Core Bluetooth Framework
+
+**Overview**
+
+> The [Core Bluetooth Framework](https://developer.apple.com/documentation/corebluetooth) provides the classes needed for your apps to communicate with Bluetooth-equipped low energy (LE) and Basic Rate / Enhanced Data Rate (BR/EDR) wireless technology.
+
+> NOTE: Don’t subclass any of the classes of the Core Bluetooth framework. Overriding these classes isn’t supported and results in undefined behavior.
+
+
 ***
 
 # Taptic Engine
