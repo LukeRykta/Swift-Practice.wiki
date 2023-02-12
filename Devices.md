@@ -12,7 +12,8 @@ Step 2.
 
 Step 3.
 
-> Name your project
+> a. Name your project
+> b. Choose "Watch App with Companion iOS App"
 >
 > <img width="450" alt="MacStep3" src="https://user-images.githubusercontent.com/33665021/218340361-f0a42eb6-4781-4bb4-9ebc-4d81ccfe9ba5.png">
 
