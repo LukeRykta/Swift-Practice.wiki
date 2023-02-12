@@ -14,4 +14,5 @@
     XCode
 ### **[Resources](https://github.com/LukeRykta/Swift-Practice/wiki/Resources)** 
     Art, Assets, etc...
-
+### **[Brand](https://github.com/LukeRykta/Swift-Practice/wiki/Brand)**
+    Software, 
