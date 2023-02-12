@@ -1,6 +1,5 @@
 # Macbook
-
-![icons8-xcode-450](https://user-images.githubusercontent.com/33665021/218341145-8225bc13-c48a-4a63-b957-17a5e71319c6.png)
+![icons8-xcode-144](https://user-images.githubusercontent.com/33665021/218341174-f28024f5-b307-4197-8123-29c6a08cf62e.png)
 
 Step 1. 
 > Install Xcode from https://developer.apple.com/xcode/
