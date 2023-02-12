@@ -7,6 +7,7 @@ Step 1.
 Step 2. 
 
 > Open Xcode and create a new project
+>
 > <img width="450" alt="MacStep2" src="https://user-images.githubusercontent.com/33665021/218340346-09c794e9-4390-4d25-a5b2-e6db4145c69c.png">
 
 Step 3.
