@@ -38,7 +38,7 @@ Step1.
 
 Step2.
 
->a. Chose "product" from menu bar
+>a. Choose "product" from menu bar
 >
 >b. Scroll down to "Destination" 
 >
