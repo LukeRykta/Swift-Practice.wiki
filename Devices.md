@@ -32,7 +32,9 @@ Step 4.
 
 >(NOTE: Complete MacOS Setup above before)
 
-Step1. Plug device into computer
+Step1. 
+
+>Plug device into computer
 
 Step2.
 
