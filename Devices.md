@@ -42,7 +42,7 @@ Step2.
 >
 >c. Locate your device from the drop down menu
 
-<img width="450" alt="Screenshot 2023-02-15 at 4 01 18 PM" src="https://user-images.githubusercontent.com/33665021/219182309-5d3ed6e0-d2b5-4f8d-83aa-2fb471e70703.png">
+<img width="550" alt="Screenshot 2023-02-15 at 4 01 18 PM" src="https://user-images.githubusercontent.com/33665021/219182309-5d3ed6e0-d2b5-4f8d-83aa-2fb471e70703.png">
 
 
 # Watch
