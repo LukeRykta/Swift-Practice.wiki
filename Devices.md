@@ -30,4 +30,18 @@ Step 4.
 
 # iPhone
 
+>(NOTE: Complete MacOS Setup above before)
+
+Step1. Plug device into computer
+
+Step2.
+
+>a. Chose "product" from menu bar
+>
+>b. Scroll down to "Destination" 
+>
+>c. Locate your device from the drop down menu
+
+
+
 # Watch
