@@ -79,6 +79,10 @@ Z-axis acceleration in G's (gravitational force).
 
 > Bluetooth is an open wireless technology standard for transmitting fixed and mobile electronic device data over short distances. 
 
+### Core Bluetooth Programming Guide
+
+Beginners guide for bluetooth development on Apple devices
+
 ### Core Bluetooth Framework
 
 **Overview**
