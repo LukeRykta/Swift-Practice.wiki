@@ -78,7 +78,9 @@ This will be some example pseudocode for the event detection in the project:
             data.append(Double(accelerometer.x))
         }
     }
-
+    
+    //For the peak and valley detection we will be using a smooth z-wave algorithm written by Jean-Paul
+    //https://stackoverflow.com/questions/22583391/peak-signal-detection-in-realtime-timeseries-data/22640362#22640362  
 
 ***
 
