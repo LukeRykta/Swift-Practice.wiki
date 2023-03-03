@@ -79,8 +79,41 @@ This will be some example pseudocode for the event detection in the project:
         }
     }
     
-    //For the peak and valley detection we will be using a smooth z-wave algorithm written by Jean-Paul
-    //https://stackoverflow.com/questions/22583391/peak-signal-detection-in-realtime-timeseries-data/22640362#22640362  
+    //For the peak and valley detection we will be using a smooth z-wave algorithm written by Jean-Paul.
+    //https://stackoverflow.com/questions/22583391/peak-signal-detection-in-realtime-timeseries-data/22640362#22640362
+    isBumped(data){
+        let peakFlag = false
+        let valleyFlag = false
+        let MAXLATENCY = some value
+        let latency = 0
+        //For the peak and valley detection we will be using a smooth z-wave algorithm written by Jean-Paul.
+        //https://stackoverflow.com/questions/22583391/peak-signal-detection-in-realtime-timeseries-data/22640362#22640362
+        let peaksNvalleys = ThresholdingAlgo(y:data, lag, threshold, influence)
+        for i in 0...peaksNvalleys.count - 1{
+            
+            if peakFlag = true{
+                latency += 1
+                if valleyFlag = true && latency <= MAXLATENCY{
+                     //Found a peak and valley in our expected windowsize!
+                     return true
+                }
+
+                //If there is too long of a delay reset
+                if latency > MAXLATENCY{
+                    peakFlag = false
+                    valleyFlag = false
+                    latency = 0 
+                }
+            }
+            if peaksNvalleys [i] == 1{
+               peakFlag = true
+            }
+             if peaksNvalleys [i] == -1{
+               valleyFlag = true
+            } 
+        }
+        return false
+    }  
 
 ***
 
