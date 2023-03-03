@@ -71,9 +71,13 @@ Using these features found within the accelerometer data, we can detect a fist-b
 
 This will be some example pseudocode for the event detection in the project: 
 
-`EventDetector (){
+`EventDetector () {
+
 Set up accelerometer to output data
-while ()
+
+while (){
+
+}
 }`
 
 
