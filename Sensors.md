@@ -59,6 +59,14 @@ Z-axis acceleration in G's (gravitational force).
 
 4. Perform some action.
 
+### Event Detection
+
+Through some rudimentary research, rather than detecting event using a trained machine learning model (requires a large dataset) or purely hard coding some threshold value on the accelerometer. We detect our fist-bump event using three distinct features of the data. 
+ 
+> * A peak.
+> * A valley.
+> * The latency (time/samples) between these two events. 
+    
 
 
 ***
