@@ -66,7 +66,15 @@ Through some rudimentary research, rather than detecting event using a trained m
 > * A peak.
 > * A valley.
 > * The latency (time/samples) between these two events. 
-    
+
+Using these features found within the accelerometer data, we can detect a fist-bump and if coded well (minimize runtime), we can instantly get a response back if an event that falls within these parameters. 
+
+This will be some example pseudocode for the event detection in the project: 
+
+`EventDetector (){
+Set up accelerometer to output data
+while ()
+}`
 
 
 ***
