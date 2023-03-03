@@ -111,7 +111,7 @@ This will be some example pseudocode for the event detection using this method i
         }
         return false
     }  
-The biggest downsides to this method is runtime. It took roughly 14 second to calculate the peaks and valleys of sample dataset with a size of 100. Imagine the runtime of hundreds or even thousands of samples per second, this is not a realistic option for an application that should be quick and reliable. 
+The biggest downsides to this method is runtime. It took roughly 14s seconds to calculate the peaks and valleys of sample dataset with a size of 100. Imagine the runtime of hundreds or even thousands of samples per second! This is not a realistic option for an application that should be quick and reliable. 
 
 A better solution would be a finite state machine solution. 
 Here's an example model describing its function: 
