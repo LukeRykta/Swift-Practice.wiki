@@ -59,7 +59,7 @@ Z-axis acceleration in G's (gravitational force).
 
 4. Perform some action.
 
-### Event Detection
+### Event Detection : Peak and Valley using smooth Z-Wave Algorithm
 
 Through some rudimentary research, rather than detecting event using a trained machine learning model (requires a large dataset) or purely hard coding some threshold value on the accelerometer. We detect our fist-bump event using three distinct features of the data. 
  
@@ -69,7 +69,7 @@ Through some rudimentary research, rather than detecting event using a trained m
 
 Using these features found within the accelerometer data, we can detect a fist-bump and if coded well (minimize runtime), we can instantly get a response back if an event that falls within these parameters. 
 
-This will be some example pseudocode for the event detection in the project: 
+This will be some example pseudocode for the event detection using this method in the project: 
 
     EventDetector(){
         //Set up accelerometer to output data
@@ -111,6 +111,11 @@ This will be some example pseudocode for the event detection in the project:
         }
         return false
     }  
+The biggest downsides to this method is runtime. It took roughly 14 second to calculate the peaks and valleys of sample dataset with a size of 100. Imagine the runtime of hundreds or even thousands of samples per second, this is not a realistic option for an application that should be quick and reliable. 
+
+A better solution would be a finite state machine solution. 
+Here's an example model describing its function: 
+![](https://i.imgur.com/VpBJl3u.png)
 
 ***
 
