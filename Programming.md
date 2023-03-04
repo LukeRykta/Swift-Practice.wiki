@@ -18,4 +18,5 @@
 ## Building layouts with stack views
 
 >
-![](https://docs-assets.developer.apple.com/published/5cda30e96043531837daece8016db51b/Building-Layouts-with-Stack-Views-2~dark@2x.png)
+<img width="520" alt="Building-Layouts-with-Stack-Views-2~dark@2x" src="https://user-images.githubusercontent.com/33665021/222932573-77b371ae-6c86-4a61-9fca-879c38a3e038.png">
+
