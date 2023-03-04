@@ -15,7 +15,7 @@
 
 > SwiftUI helps you build great-looking apps across all Apple platforms with the power of Swift — and surprisingly little code. You can bring even better experiences to everyone, on any Apple device, using just one set of tools and APIs.
 
-** Building layouts with stack views **
+**Building layouts with stack views**
 
 >
 <img width="520" alt="Building-Layouts-with-Stack-Views-2~dark@2x" src="https://user-images.githubusercontent.com/33665021/222932573-77b371ae-6c86-4a61-9fca-879c38a3e038.png">
