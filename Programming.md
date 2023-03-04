@@ -18,5 +18,29 @@
 **Building layouts with stack views**
 
 >
-<img width="520" alt="Building-Layouts-with-Stack-Views-2~dark@2x" src="https://user-images.githubusercontent.com/33665021/222932573-77b371ae-6c86-4a61-9fca-879c38a3e038.png">
+<img width="420" alt="Building-Layouts-with-Stack-Views-2~dark@2x" src="https://user-images.githubusercontent.com/33665021/222932573-77b371ae-6c86-4a61-9fca-879c38a3e038.png">
+
+`struct ProfileView: View {`
+    `var body: some View {`
+        `ZStack(alignment: .bottom) {`
+            `Image("ProfilePicture")`
+                `.resizable()`
+                `.aspectRatio(contentMode: .fit)`
+            `HStack {`
+                `VStack(alignment: .leading) {`
+                    `Text("Rachael Chiseck")`
+                        `.font(.headline)`
+                    `Text("Chief Executive Officer")`
+                        `.font(.subheadline)`
+                `}`
+                `Spacer()`
+            `}`
+            `.padding()`
+            `.foregroundColor(.primary)`
+            `.background(Color.primary`
+                            `.colorInvert()`
+                            `.opacity(0.75))`
+        `}`
+    `}`
+`}`
 
