@@ -18,9 +18,7 @@ Step 3.
 >
 > b. Choose "Watch App with Companion iOS App" 
 >
-> NOTE: This step is needed for first time setup when creating a watch only app.
->
->This allows for enabling developer mode on the watchOS.
+> NOTE: This step is needed for first time setup when creating a watch only app. This allows for enabling developer mode on the watchOS.
 >
 > <img width="450" alt="MacStep3" src="https://user-images.githubusercontent.com/33665021/218340361-f0a42eb6-4781-4bb4-9ebc-4d81ccfe9ba5.png">
 
