@@ -15,11 +15,7 @@
 
 > SwiftUI helps you build great-looking apps across all Apple platforms with the power of Swift — and surprisingly little code. You can bring even better experiences to everyone, on any Apple device, using just one set of tools and APIs.
 
-## Splash Screen
+## Building layouts with stack views
 
-Step1.
-Find a logo/icon image to add to your asset file.
-ICONS8 resource:
-https://icons8.com/
-
-Step2.
+>
+![](https://docs-assets.developer.apple.com/published/5cda30e96043531837daece8016db51b/Building-Layouts-with-Stack-Views-2~dark@2x.png)
