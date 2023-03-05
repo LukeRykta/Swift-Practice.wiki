@@ -216,6 +216,11 @@ An example template for this event handling would be:
     }
 ```
 
+Many of these handlers can be found in the [documentation](https://developer.apple.com/documentation/corehaptics/chhapticengine/3043662-start) starting from "func start()" and making your way down.
+
+
+
+Audio and Haptic Files from URL's or internal files has yet to be investigated, but is more than doable.
 
 
 # Speaker
