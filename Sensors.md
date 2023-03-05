@@ -218,7 +218,12 @@ An example template for this event handling would be:
 
 Many of these handlers can be found in the [documentation](https://developer.apple.com/documentation/corehaptics/chhapticengine/3043662-start) starting from "func start()" and making your way down.
 
+The flexibility of creating a scaling haptic engine early on allows us to create haptic feedback patterns and play around with all that haptic can do. There are many variables in the Core Haptics library that can be used to make unique patterns. For this example, we'll use a simple buzz that can be turned into variables `Sharpness` and `Intensity` respectively. 
 
+1. Sharpness may look like this: `let sharpness = CHHapticEventParameter(parameterID: .hapticSharpness, value: 1)`
+2. Intensity may look like this: `let intensity = CHHapticEventParameter(parameterID: .hapticIntensity, value: 1)`
+
+Both values are are given their own parameterID's to identify the haptic quality and assigned an "intensity" value for each quality.
 
 Audio and Haptic Files from URL's or internal files has yet to be investigated, but is more than doable.
 
