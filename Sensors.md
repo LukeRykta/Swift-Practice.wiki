@@ -157,30 +157,19 @@ Beginners guide for bluetooth development on Apple devices
 
 > A combination of “tap” and “[haptic](https://www.webopedia.com/definitions/haptic/) feedback,” Taptic engine is a name Apple created for its technology that provides tactile sensations in the form of vibrations to users of mobile Apple products.
 
-https://developer.apple.com/documentation/corehaptics/preparing_your_app_to_play_haptics
+### Pattern Overview
+
+<img width="511" alt="ch-intro-block-diagram_dark@2x" src="https://user-images.githubusercontent.com/58835322/222935302-fc1496ed-3b7d-42ba-9a4d-d88e8557cbae.png">
 
 ### Setup
 >  The [CHHapticEngine](https://developer.apple.com/documentation/corehaptics/chhapticengine) is your app’s interface to the haptic device. Use an instance of a haptic engine to perform these key tasks:
 > * Create players to play those haptic and audio patterns.
 > * Play haptic patterns directly from a file URL.
-> * Modulate haptic patterns during playback.
+> * Modulate haptic and audio patterns following conditions.
 
-### Pattern Overview
-
-<img width="511" alt="ch-intro-block-diagram_dark@2x" src="https://user-images.githubusercontent.com/58835322/222935302-fc1496ed-3b7d-42ba-9a4d-d88e8557cbae.png">
 
 > Create this engine early in your app’s life cycle—for example, in your main view controller’s [viewDidLoad()](https://developer.apple.com/documentation/uikit/uiviewcontroller/1621495-viewdidload)—and store it in an instance variable or property so it doesn’t go out of scope during playback.
 
-var engine: CHHapticEngine!
-...
-
-
-// Create and configure a haptic engine.
-do {
-    engine = try CHHapticEngine()
-} catch let error {
-    fatalError("Engine Creation Error: \(error)")
-}
 
 # Speaker
 ![image](https://user-images.githubusercontent.com/80142097/216863438-70f6adda-905a-4728-a052-ae0ee71e75f5.png)
