@@ -237,11 +237,3 @@ In the previous block of code for this topic you may have noticed a pattern bein
 ```
 
 Audio and Haptic Files from URL's or internal files has yet to be investigated, but is more than doable.
-
-
-# Speaker
-![image](https://user-images.githubusercontent.com/80142097/216863438-70f6adda-905a-4728-a052-ae0ee71e75f5.png)
-
-**Introduction**
-
-> I meannn... come on lol
