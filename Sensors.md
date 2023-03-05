@@ -174,7 +174,7 @@ Beginners guide for bluetooth development on Apple devices
 Create a haptic engine instance and maintaining a strong reference to it early on so that it doesn't go out of scope.
 
 Example:
-`func prepareHapticEngine(){
+```func prepareHapticEngine(){
      do{
           // Creates and starts a haptic engine using a pre-defined engine (Example: @State var engine: CHHapticEngine?) (Make sure the library Core Haptics is imported)
           engine = try CHHapticEngine()
@@ -182,7 +182,7 @@ Example:
      } catch {
             print("Failed to start haptic engine: \{error}")
        }
- }`
+ }```
 
 
 # Speaker
