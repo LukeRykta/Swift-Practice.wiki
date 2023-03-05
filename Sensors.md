@@ -171,7 +171,18 @@ Beginners guide for bluetooth development on Apple devices
 > Create this engine early in your app’s life cycle—for example, in your main view controller’s [viewDidLoad()](https://developer.apple.com/documentation/uikit/uiviewcontroller/1621495-viewdidload)—and store it in an instance variable or property so it doesn’t go out of scope during playback.
 
 ### Setup
+Create a haptic engine instance and maintaining a strong reference to it early on so that it doesn't go out of scope.
 
+Example:
+`func prepareHapticEngine(){
+     do{
+          // Creates and starts a haptic engine using a pre-defined engine (Example: @State var engine: CHHapticEngine?) (Make sure the library Core Haptics is imported)
+          engine = try CHHapticEngine()
+          try engine?.start()
+     } catch {
+            print("Failed to start haptic engine: \{error}")
+       }
+ }`
 
 
 # Speaker
