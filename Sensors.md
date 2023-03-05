@@ -149,6 +149,9 @@ Beginners guide for bluetooth development on Apple devices
 
 ### Central and Peripheral Devices
 
+[Setting Up Local Device as Peripheral](https://developer.apple.com/library/archive/documentation/NetworkingInternetWeb/Conceptual/CoreBluetooth_concepts/BestPracticesForSettingUpYourIOSDeviceAsAPeripheral/BestPracticesForSettingUpYourIOSDeviceAsAPeripheral.html#//apple_ref/doc/uid/TP40013257-CH5-SW1)
+[Performing Common Central Role Tasks](https://developer.apple.com/library/archive/documentation/NetworkingInternetWeb/Conceptual/CoreBluetooth_concepts/PerformingCommonCentralRoleTasks/PerformingCommonCentralRoleTasks.html#//apple_ref/doc/uid/TP40013257-CH3-SW1)
+
 ![image](https://user-images.githubusercontent.com/80142097/222941315-099ddd96-9950-4609-994e-d5dbc14ec516.png)
 
 
