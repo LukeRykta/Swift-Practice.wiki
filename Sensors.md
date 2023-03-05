@@ -135,7 +135,7 @@ Here's an example model describing its function:
 
 > Bluetooth is an open wireless technology standard for transmitting fixed and mobile electronic device data over short distances. 
 
-### Core Bluetooth Programming Guide
+### [Core Bluetooth Programming Guide](https://developer.apple.com/library/archive/documentation/NetworkingInternetWeb/Conceptual/CoreBluetooth_concepts/AboutCoreBluetooth/Introduction.html#//apple_ref/doc/uid/TP40013257)
 
 Beginners guide for bluetooth development on Apple devices
 
@@ -146,6 +146,10 @@ Beginners guide for bluetooth development on Apple devices
 > The [Core Bluetooth Framework](https://developer.apple.com/documentation/corebluetooth) provides the classes needed for your apps to communicate with Bluetooth-equipped low energy (LE) and Basic Rate / Enhanced Data Rate (BR/EDR) wireless technology.
 
 > NOTE: Don’t subclass any of the classes of the Core Bluetooth framework. Overriding these classes isn’t supported and results in undefined behavior.
+
+### Central and Peripheral Devices
+
+![image](https://user-images.githubusercontent.com/80142097/222941315-099ddd96-9950-4609-994e-d5dbc14ec516.png)
 
 
 ***
