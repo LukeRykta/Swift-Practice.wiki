@@ -185,6 +185,38 @@ Example:
  }
 ```
 
+We can then create a function that will deal with handling the state of the haptic engine. The states need to be handled as to not interfere with other haptic feedbacks that may take place on the device. 
+
+An example template for this event handling would be:
+```
+    func triggerHapticFeedback() {
+        // Create a haptic feedback pattern
+        let pattern = try! CHHapticPattern(events: [createHapticEvent()], parameters: [])
+        
+        // Stop the player if it's already running
+        engine?.stoppedHandler = { reason in
+            print("Stopped due to \(reason)")
+        }
+        engine?.stop(completionHandler: nil)
+        
+        // Create a haptic feedback player
+        let player = try! engine?.makePlayer(with: pattern)
+        
+        // Start the player if the engine is running
+        engine?.stoppedHandler = { reason in
+            print("Stopped due to \(reason)")
+        }
+        engine?.start(completionHandler: { (error) in
+            if let error = error {
+                print("Failed to start haptic engine: \(error)")
+                } else {
+                    try! player?.start(atTime: 0)
+            }
+        })
+    }
+```
+
+
 
 # Speaker
 ![image](https://user-images.githubusercontent.com/80142097/216863438-70f6adda-905a-4728-a052-ae0ee71e75f5.png)
