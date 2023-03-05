@@ -31,6 +31,8 @@ Step 4.
 
 
 # iPhone
+![image](https://user-images.githubusercontent.com/33665021/222941136-c5ca9528-8475-428d-a7b3-82538400a4aa.png)
+
 
 >(NOTE: Complete MacOS Setup above before)
 
