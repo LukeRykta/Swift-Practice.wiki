@@ -182,7 +182,8 @@ Example:
      } catch {
             print("Failed to start haptic engine: \{error}")
        }
- }```
+ }
+```
 
 
 # Speaker
