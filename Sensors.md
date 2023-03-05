@@ -225,6 +225,17 @@ The flexibility of creating a scaling haptic engine early on allows us to create
 
 Both values are are given their own parameterID's to identify the haptic quality and assigned an "intensity" value for each quality.
 
+In the previous block of code for this topic you may have noticed a pattern being declared. That pattern is looking for an event return that relies on qualities such as sharpness and intensity to be returned to produce said pattern. A full example of what this event pattern would look like is as follows:
+
+```
+    func createHapticEvent() -> CHHapticEvent {
+            let intensity = CHHapticEventParameter(parameterID: .hapticIntensity, value: 1)
+            let sharpness = CHHapticEventParameter(parameterID: .hapticSharpness, value: 1)
+
+            return CHHapticEvent(eventType: .hapticTransient, parameters: [intensity, sharpness], relativeTime: 0)
+    }
+```
+
 Audio and Haptic Files from URL's or internal files has yet to be investigated, but is more than doable.
 
 
