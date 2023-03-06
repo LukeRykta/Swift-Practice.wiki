@@ -50,7 +50,7 @@ struct ProfileView: View {
 
 **Opacity/Material**
 
-```
+```Swift
 ZStack {
     Color.teal
     Label("Flag", systemImage: "flag.fill")
