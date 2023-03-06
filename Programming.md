@@ -48,6 +48,7 @@ struct ProfileView: View {
 
 >A [VStack](https://developer.apple.com/documentation/SwiftUI/VStack) simultaneously renders any on- or off-screen views it contains. >Using VStack is ideal when you have a small number of subviews. However, if your app needs to display many more subviews, consider using >[LazyVStack](https://developer.apple.com/documentation/SwiftUI/LazyVStack), which only renders the views when the app needs to display >them onscreen.
 
+**Opacity/Material**
 
 ```
 ZStack {
