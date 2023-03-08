@@ -243,4 +243,4 @@ In the previous block of code for this topic you may have noticed a pattern bein
     }
 ```
 
-For an application that will receive a bluetooth
+What's important is that the CHHapticPattern receives this CHHapticEvent. `let pattern = try! CHHapticPattern(events: [createHapticEvent()], parameters: [])` takes the returned CHHapticPattern and saves the event in an array to be used as a pattern. Note: This is one of three methods that can be used to create haptic patterns. Another method worth looking into is the [Dictionary](https://developer.apple.com/documentation/corehaptics/chhapticpattern).
