@@ -243,4 +243,4 @@ In the previous block of code for this topic you may have noticed a pattern bein
     }
 ```
 
-Audio and Haptic Files from URL's or internal files has yet to be investigated, but is more than doable.
+For an application that will receive a bluetooth
