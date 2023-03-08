@@ -244,3 +244,9 @@ In the previous block of code for this topic you may have noticed a pattern bein
 ```
 
 What's important is that the CHHapticPattern receives this CHHapticEvent. `let pattern = try! CHHapticPattern(events: [createHapticEvent()], parameters: [])` takes the returned CHHapticPattern and saves the event in an array to be used as a pattern. Note: This is one of three methods that can be used to create haptic patterns. Another method worth looking into is the [Dictionary](https://developer.apple.com/documentation/corehaptics/chhapticpattern).
+
+More importantly, we need to identify what type of haptic will be used for our project and what will be the triggers for the haptics. There are some essential haptics that will be included by default...
+
+1. Trigger: When both users receive bluetooth package (contact) (Pattern: Haptic, type: Short buzz, time: 1 second).
+2. Trigger: When a configuration is set in-app (This is only if we decide to develop and options menu for the users) (Pattern: Haptic, type: Short buzz, time: .5 second).
+3. Trigger: When users receive notification for if the contact was accepted or not (Pattern: Haptic and audio, type: Short buzz, time: .5 second).
