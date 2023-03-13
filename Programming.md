@@ -71,6 +71,7 @@ struct ProfileView: View {
 **Opacity/Material**
 
 ```Swift
+//.regualarMaterial isn't available in watchOS
 ZStack {
     Color.teal
     Label("Flag", systemImage: "flag.fill")
