@@ -7,9 +7,23 @@
 
 **Building Objects/Classes**
 >Swift acts a lot like java in the case that when building classes it copies the same layout but just uses different syntax. 
->
 >See the below example code.
 
+```Swift
+import UIKit
+
+class Developer {
+   var name: String
+   var jobTitle: String
+   var yearsExp: Int
+
+   init(name: String, jobTitle: String, yearsExp: Int){
+        self.name = name
+        self.name = jobTitle
+        self.name = yearsExp
+      }
+}
+```
 
 ***
 
