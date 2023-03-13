@@ -25,6 +25,8 @@ class Developer {
 }
 ```
 
+**Commmands, Quality of Life, QOL**
+>Command+Shift+L
 ***
 
 # SwiftUI
