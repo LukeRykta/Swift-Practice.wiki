@@ -5,6 +5,12 @@
 
 > Swift is a general-purpose, multi-paradigm, compiled programming language developed by Apple Inc. and the open-source community, first released in 2014. Swift was developed as a replacement for Apple's earlier programming language Objective-C
 
+**Building Objects/Classes**
+>Swift acts a lot like java in the case that when building classes it copies the same layout but just uses different syntax. 
+>
+>See the below example code.
+
+
 ***
 
 # SwiftUI
