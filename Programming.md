@@ -26,7 +26,8 @@ class Developer {
 ```
 
 **Commmands, Quality of Life, QOL**
-###Libraries
+
+Libraries
 >Command+Shift+L
 ***
 
