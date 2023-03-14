@@ -93,4 +93,4 @@ ZStack {
 **Helpful resources:**
 * [Setup and Troubleshooting WatchOs/iOS Companion App](https://www.linkedin.com/pulse/creating-ios-watch-app-companion-using-xcode-140-philippe-asselbergh/)
 * [Sending Data Between Devices Using Watch Connectivity](https://betterprogramming.pub/sending-data-between-watchos-and-ios-apps-cf924e21b3c2)
-
+* [WCSession (The object that initiates communication between a WatchKit extension and its companion iOS app)](https://developer.apple.com/documentation/watchconnectivity/wcsession)
