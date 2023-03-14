@@ -1,4 +1,6 @@
-# Swift
+# Fundamental
+
+## Swift
 ![image](https://user-images.githubusercontent.com/33665021/216873825-1d9f9a35-09d6-4ea0-b406-fc1da7ff06c7.png)
 
 **Introduction**
@@ -31,7 +33,7 @@ Libraries
 >Command+Shift+L
 ***
 
-# SwiftUI
+## SwiftUI
 ![image](https://user-images.githubusercontent.com/80142097/216887338-050aa80c-f252-43e7-823e-0bdc807ffab8.png)
 
 
@@ -83,3 +85,12 @@ ZStack {
         .background(.regularMaterial, in: RoundedRectangle(cornerRadius: 8))
 }
 ```
+
+# Core Concepts
+
+## Companion App Communication 
+
+**Helpful resources:**
+* [Setup and Troubleshooting WatchOs/iOS Companion App](https://www.linkedin.com/pulse/creating-ios-watch-app-companion-using-xcode-140-philippe-asselbergh/)
+* [Sending Data Between Devices Using Watch Connectivity](https://betterprogramming.pub/sending-data-between-watchos-and-ios-apps-cf924e21b3c2)
+
