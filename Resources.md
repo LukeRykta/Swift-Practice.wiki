@@ -29,3 +29,11 @@ Contents of killxcode.sh
     sudo rm -rf /System/Library/Receipts/com.apple.pkg.XcodeSystemResources.bom
     sudo rm -rf /System/Library/Receipts/com.apple.pkg.XcodeSystemResources.plist
     sudo rm -rf /private/var/db/receipts/com.apple.pkg.Xcode.bom
+
+Re-download and install Xcode from the developer website NOT from the AppStore.
+
+https://download.developer.apple.com/Developer_Tools/Xcode_14.2/Xcode_14.2.xip
+
+Don't forget to install command line tools as well. 
+
+https://download.developer.apple.com/Developer_Tools/Command_Line_Tools_for_Xcode_14.2/Command_Line_Tools_for_Xcode_14.2.dmg
