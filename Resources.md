@@ -8,6 +8,10 @@ https://github.com/github/linguist/blob/master/lib/linguist/languages.yml
 
 THE NUCLEAR OPTION: 
 If you need to uninstall XCode for any reason. 
+You will need to create a Shell script that deletes all related files Xcode. 
+
+Contents of killxcode.sh
+
     killall Xcode
     xcrun -k
     xcodebuild -alltargets clean
